@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Толя | CV</title>
+    <meta name="description" content="Сайт-визитка и портфолио">
+    
+    <!-- Подключаем CSS -->
+    <link rel="stylesheet" href="main.css">
+    
+    <!-- Подключаем шрифты Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    
+    <!-- Иконки Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon (можно добавить позже) -->
+    <link rel="icon" type="image/x-icon" href="me.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">Толя</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Привет, я <span class="highlight">Толя</span></h1>
+                    <h2 class="hero-subtitle">Разработчик & Исследователь</h2>
+                    <p class="hero-description">
+                        Хотелось бы создавать цифровые решения, но я всего-лишь путник в этот дивный мир. 
+                        Этот сайт — моя визитная карточка в вебе (прикольно).
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Связаться</a>
+                        <a href="#projects" class="btn btn-secondary">Мои проекты</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="me.png" alt="German-D" class="profile-photo">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Я увлекаюсь почти всем и, одновременно ничем. Изучаю современные технологии (я уверен в этом) и создаю интересные проекты (хотелось бы). 
+                        Мой путь в IT начался с того, что я случайно наткнулся на stepick, поизучал python и потом уехал на север, работать. Но кодером так и не стал ;(.
+                    </p>
+                    <p>
+                        Верю, что лучший способ научиться — делать что-то своими руками. 
+                        Этот сайт-визитка создан как учебный проект, но с практическим применением (gpt упрощает сильно, от этого малость страшно, но круто).
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Работаю удалённо (хехе, ага, конечно)</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Постоянно учусь (стараюсь)</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-code"></i>
+                            <span>Люблю пить кофе и чай с плюшками</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-target="14643">0</div>
+                        <div class="stat-label">Завершенных проектов</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="35067">0</div>
+                        <div class="stat-label">Часов кодинга</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="4">0</div>
+                        <div class="stat-label">Изученных языка</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Мои навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <ul class="skill-list">
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>Адаптивная верстка</li>
+                        <li>Git & GitHub</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Инструменты</h3>
+                    <ul class="skill-list">
+                        <li>Visual Studio Code</li>
+                        <li>Figma</li>
+                        <li>Git</li>
+                        <li>Chrome DevTools</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-language"></i> Языки</h3>
+                    <ul class="skill-list">
+                        <li>Русский (родной)</li>
+                        <li>Английский (технический)</li>
+                        <li>Немецкий (базовый)</li>
+                        <li> Армянский (носитель)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Мои проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Сайт-визитка</h3>
+                    <p>Тот самый сайт, на котором вы находитесь. Создан с нуля на HTML, CSS и JavaScript. (факт)</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JS</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Игра на JavaScript</h3>
+                    <p>Простая браузерная игра, созданная в процессе изучения JavaScript.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Canvas</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Адаптивный лендинг</h3>
+                    <p>Лендинг страница, которая идеально отображается на всех устройствах.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Flexbox</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь со мной</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>Всегда открыт к новым возможностям и интересным проектам!</p>
+                    <div class="contact-links">
+                        <a href="mailto:example@email.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>example@email.com</span>
+                        </a>
+                        <a href="https://github.com" target="_blank" class="contact-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub профиль</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <i class="fab fa-telegram"></i>
+                            <span>Telegram</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Ваш email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Ваше сообщение" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Анатолий</div>
+                <p class="footer-text">© 2025 Все права защищены. Сайт создан как учебный проект.</p>
+                <div class="footer-links">
+                    <a href="#home">Главная</a>
+                    <a href="#about">Обо мне</a>
+                    <a href="#projects">Проекты</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключаем JavaScript -->
+    <script src="js.js"></script>
+</body>
+</html>
